@@ -25,8 +25,6 @@ export const hero = {
   lineOne: "Kept",
   lineTwo: "forever.",
   // Full-screen fallback photo. To use a film instead, set videoSrc below.
-  photo:
-    "https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=2000&auto=format&fit=crop",
   videoSrc: "/hero2.mp4",
 };
 
